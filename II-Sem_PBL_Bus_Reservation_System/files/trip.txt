@@ -1,0 +1,5 @@
+1 Dehradun-Delhi 10:00 500 20
+2 Delhi-Chandigarh 12:00 400 20
+3 Chandigarh-Manali 14:00 700 20
+4 Manali-Shimla 16:00 600 20
+5 Shimla-Mussoorie 18:00 550 20

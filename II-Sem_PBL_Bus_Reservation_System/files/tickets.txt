@@ -1,0 +1,3 @@
+|  Name  |ID | Destination     | Time   |no.of seats| Fare |Seat no.|
++--------+---+-----------------+--------+-----------+------+--------+
+| abc | 2 | Delhi-Chandigarh | 12:00 | 3 | 1200.00 | 5, 3, 12 |

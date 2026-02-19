@@ -1,0 +1,8 @@
+|  Name  |ID | Destination     | Time   |no.of seats| Fare |Seat no.|
++--------+---+-----------------+--------+-----------+------+--------+
+| naitik | 5 | Shimla-Mussoorie | 18:00 | 2 | 1100.00 | 1, 3 |
+| vasu | 3 | Chandigarh-Manali | 14:00 | 2 | 1400.00 | 14, 8 |
+| rudra | 3 | Chandigarh-Manali | 14:00 | 2 | 1400.00 | 2, 3 |
+| admin | 2 | Delhi-Chandigarh | 12:00 | 3 | 1200.00 | 5, 6, 7 |
+| naitik | 2 | Delhi-Chandigarh | 12:00 | 3 | 1200.00 | 1, 2, 16 |
+| naitik | 3 | Chandigarh-Manali | 14:00 | 3 | 2100.00 | 14, 15, 13 |
